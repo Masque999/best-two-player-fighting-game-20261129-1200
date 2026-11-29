@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #160a24; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { width: min(1280px, 100vw, calc((100vh - 48px) * 16 / 9)); }
+  canvas { display: block; width: 100%; height: auto; background: #2b1a4d; }
+  #note { color: rgba(255,255,255,0.55); font-size: 13px; text-align: center; padding: 8px 12px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">EMBER CLASH — two players, one keyboard. P1: A/D move, W jump, S block, F jab, G cross, H sweep, T uppercut, R surge.
+  P2: arrow keys move/jump/block, , jab, . cross, / sweep, L uppercut, ; surge. First to 2 rounds wins. No network needed.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
